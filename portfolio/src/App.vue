@@ -26,7 +26,7 @@
 
 <script setup>
 import { ref, onMounted, onUnmounted } from "vue";
-import Navbar from "./components/Navbar.vue";
+import Navbar from "./components/NavBar.vue";
 import Hero from "./components/Hero.vue";
 import About from "./components/About.vue";
 import Experience from "./components/Experience.vue";
